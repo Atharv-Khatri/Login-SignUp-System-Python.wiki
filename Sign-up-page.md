@@ -1,0 +1,1 @@
+Sign up asks for username password and gmail. Password is hidden when you type with = "*"
